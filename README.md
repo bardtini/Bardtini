@@ -1,7 +1,7 @@
 ### About me 👨‍💻
 Hi, I'm Daniel 👋 I am a passionate fullstack developer from Norway.
 
-### 🍃 Ivarsoy
+### 🍃 My Company
 I am currently the Founder & CEO of [Bardsen Org](https://bardsen.org) and this is where I spend majority of my time developing.
 
 ### 💻 Languages
