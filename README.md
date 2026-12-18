@@ -1,8 +1,8 @@
 # Hey, I'm Daniel
 
-I'm a software architect and I split my time between Norway and the US. I like tinkering with Minecraft servers just as much as I like playing on them.
+I'm a software architect and I split my time between Norway and the US. I like making things I can use myself, whether that's a little script for my home server or a part I can draw up in CAD and 3D print.
 
-I run [Bardsen Hosting](https://bardsen.org). A lot of my work there goes into the control panel people use to run their own game servers. I've also automated the WordPress setup. Most of my code is Python or JavaScript, with a bit of Bash for the stuff I keep doing by hand.
+I run [Bardsen Hosting](https://bardsen.org), where I've been automating WordPress installs and building a Discord bot so people can check service status right in chat. I mostly write Python and JavaScript, with a bit of Bash for the stuff I keep doing by hand.
 
 ## Side projects
 
@@ -10,4 +10,4 @@ I made [my homepage](https://bardsen.gg) look like a Windows 98 desktop. I also 
 
 [Ivarsøy](https://ivarsoy.no/en/) is an island off the west coast of Norway. I built a live weather map for it that shows which way the wind's blowing, how high the waves are and when the tide turns. Zoom in far enough and you can see the individual docks. [Map source code](https://github.com/bardtini/ivarsoy.no)
 
-If you have a home server, I'm curious what you're running on it. You can reach me at [daniel@bardsen.org](mailto:daniel@bardsen.org).
+I'd love to hear what you're tinkering with. [daniel@bardsen.org](mailto:daniel@bardsen.org)
