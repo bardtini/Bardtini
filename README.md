@@ -1,39 +1,12 @@
-### About Me 👨‍💻  
-Hi, I’m **Daniel** 👋, a full-stack developer originally from **Norway**, now living in **Florida**. I love working on creative projects and experimenting with new tech. When I’m not coding, you’ll probably find me gaming, optimizing my home server, or diving into some random new interest.
+# Hi, I’m Daniel 👋
 
----
+I’m a software architect splitting my time between Norway and the US. I play Minecraft, run game servers, and build tools that help other people run theirs.
 
-### 🌌 **Bardsen Org.**  
-I’m the **Founder & CEO** of [**Bardsen Org.**](https://bardsen.org), where I spend most of my time building tools, projects, and whatever else feels exciting. It’s my little corner of the internet where creativity meets tech.
+I run [Bardsen Hosting](https://bardsen.org), where I build control panel features for game servers and automate WordPress setup. I mostly write Python and JavaScript. If I get tired of typing the same commands, they end up in a Bash script.
 
----
+## Side projects
 
-### 🛰️ **Languages & Tools**  
-I mainly write in **Python**, but I’ve dabbled in plenty of other languages along the way:  
+- **[Bardsen 98](https://bardsen.gg)** is my personal site disguised as a Windows 98 desktop. I collect Pokémon cards, so I built a booster pack simulator into it. Open `PackRipper98` to try it. [Source](https://github.com/bardtini/bardsen.gg)
+- **[Ivarsøy](https://ivarsoy.no/en/)** is a live weather map for an island off Norway’s west coast. You can watch the wind move across the map, check the wave height, and see when the tide turns. [Source](https://github.com/bardtini/ivarsoy.no)
 
-- **Frontend**: JavaScript, HTML, CSS  
-- **Backend**: Python, SQL  
-- **Scripting**: Bash  
-- **Other Tech**: Unraid, APIs, and whatever gets the job done.  
-
-Always looking to learn more and pick up new skills.
-
----
-
-### 🔭 **Current Projects**  
-Here’s what I’m working on right now:  
-- **[ProCon](https://github.com/Arcturuz/ProCon)**: A productivity tool I’m excited to keep improving.  
-- **[SatireNews](https://github.com/Arcturuz/SatireNewssite)**: A fun take on news with a satirical twist.
-
----
-
-### 🌠 **What I’m Into**  
-- **Tech**: Home servers, cloud setups, and IT experiments.  
-- **Gaming**: Mostly competitive (Apex Legends, CS2, Minecraft).  
-- **Life**: Improving strength, learning new things, and finding balance.  
-
----
-
-### 📚 **Reach Out**  
-Always open to chatting, collaborating, or just geeking out about tech. You can find me here:  
-- **Email**: [daniel@bardsen.org](mailto:daniel@bardsen.org)  
+If you’re running a home server, I’d love to hear what you host on it. [daniel@bardsen.org](mailto:daniel@bardsen.org)
